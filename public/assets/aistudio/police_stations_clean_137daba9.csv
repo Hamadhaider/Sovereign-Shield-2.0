@@ -1,0 +1,646 @@
+District,station_name,Latitude,Longitude,Contact Number,Email Address
+Peshawar,East Cantt Police Station,34.0081,71.5375, 091-9210214, ccpopes@gmail.com
+Peshawar,West Cantt Police Station,34.0044,71.5344, 091-9212028, ccpopes@gmail.com
+Peshawar,Khan Raziq (City) PS,34.0125,71.5719, 091-9210211, ccpopes@gmail.com
+Peshawar,Hayatabad Police Station,33.9789,71.4442, 091-9217140, ccpopes@gmail.com
+Peshawar,University Town PS,33.9961,71.4881, 091-9216634, ccpopes@gmail.com
+Peshawar,Paharipura Police Station,34.0256,71.5947, 091-9212030, ccpopes@gmail.
+Peshawar,Bana Mari Police Station,33.9981,71.5728, 091-9210215, ccpopes@gmail.com
+Peshawar,Tatara Police Station,33.9622,71.4325, 091-9217036, ccpopes@gmail.com
+Peshawar,Badaber Police Station,33.9161,71.5283, 091-2321200, ccpopes@gmail.com
+Peshawar,Mathra Police Station,34.0886,71.4722, 091-9210213, ccpopes@gmail.com
+Charsadda,Charsadda City PS,34.1481,71.7406, 091-9220054, dpocharsadda@gmail.com
+Charsadda,Prang Police Station,34.1311,71.7486, 091-9220055, dpocharsadda@gmail.com
+Charsadda,Sardheri Police Station,34.2047,71.7914, 091-9220056, dpocharsadda@gmail.com
+Charsadda,Tangi Police Station,34.3011,71.6542, 091-9220057, dpocharsadda@gmail.com
+Charsadda,Shabqadar Police Station,34.2158,71.5511, 091-9220058, dpocharsadda@gmail.com
+Charsadda,Nisatta Police Station,34.1114,71.7961, 091-9220059, dpocharsadda@gmail.com
+Nowshera,Nowshera Cantt PS,33.9969,71.9722, 0923-9220050, dponowshera@gmail.com
+Nowshera,Nowshera City PS,34.0153,71.9814, 0923-9220051, dponowshera@gmail.com
+Nowshera,Risalpur Police Station,34.0625,71.9917, 0923-9220052, dponowshera@gmail.com
+Nowshera,Akora Khattak PS,33.9922,72.1283, 0923-9220053, dponowshera@gmail.com
+Nowshera,Pabbi Police Station,34.0094,71.7942, 0923-9220054, dponowshera@gmail.com
+Nowshera,Azakhel Police Station,33.9881,71.9056, 0923-9220055, dponowshera@gmail.com
+Khyber,Jamrud Police Station,34.0025,71.3853, 091-5822120, dpokhyber@gmail.com
+Khyber,Landi Kotal PS,34.1039,71.1447, 091-5822121, dpokhyber@gmail.com
+Khyber,Bara Police Station,33.9167,71.4667, 091-5822122, dpokhyber@gmail.com
+Khyber,Torkham Police Post,34.1189,71.0875, 091-5822123, dpokhyber@gmail.com
+Khyber,Mulla Gori PS,34.085,71.4022, 091-5822124, dpokhyber@gmail.com
+Mohmand,Ghalanai Police Station,34.3275,71.4358, 0924-290022, dpomohmand@gmail.com
+Mohmand,Ekka Ghund PS,34.25,71.5167, 0924-290023, dpomohmand@gmail.com
+Mohmand,Lakaro Police Station,34.5667,71.3333, 0924-290024, dpomohmand@gmail.com
+Mohmand,Khwaizi Police Station,34.4011,71.1825, 0924-290025, dpomohmand@gmail.com
+Mardan,City Police Station Mardan,34.1989,72.0447, 0937-9230245, dpomardan@gmail.com
+Mardan,Cantt Police Station Mardan,34.2001,72.0156, 0937-9230246, dpomardan@gmail.com
+Mardan,Hoti Police Station,34.2089,72.0622, 0937-9230247, dpomardan@gmail.com
+Mardan,Saddar Police Station Mardan,34.185,72.03, 0937-9230248, dpomardan@gmail.com
+Mardan,Par Hoti Police Station,34.215,72.0711, 0937-9230249, dpomardan@gmail.com
+Mardan,Takht Bhai Police Station,34.2775,71.9328, 0937-9230211, dpomardan@gmail.com
+Mardan,Lund Khwar Police Station,34.3853,71.9833, 0937-9230212, dpomardan@gmail.com
+Mardan,Katlang Police Station,34.3486,72.0792, 0937-9230501, dpomardan@gmail.com
+Mardan,Rustam Police Station,34.3447,72.2853, 0937-9230502, dpomardan@gmail.com
+Mardan,Shergarh Police Station,34.3211,71.9056, 0937-9230213, dpomardan@gmail.com
+Mardan,Garhi Kapura Police Station,34.1883,72.1833, 0937-9230250, dpomardan@gmail.com
+Mardan,Jabbar Police Station,34.3514,72.1556, 0937-811055, dpomardan@gmail.com
+Mardan,Toru Police Station,34.15,72.1, 0937-9230251, dpomardan@gmail.com
+Swabi,Swabi City Police Station,34.1203,72.4689, 0938-221163, dposwabi@gmail.com
+Swabi,Kalu Khan Police Station,34.2117,72.3025, 0938-221303, dposwabi@gmail.com
+Swabi,Lahor Police Station,33.9214,72.3556, 0938-250325, dposwabi@gmail.com
+Swabi,Zaida Police Station,34.0667,72.4667, 0938-270404, dposwabi@gmail.com
+Swabi,Topi Police Station,34.0703,72.6214, 0938-271313, dposwabi@gmail.com
+Swabi,Gadoon Police Station,34.1333,72.6667, 0938-271515, dposwabi@gmail.com
+Swabi,Yar Hussain Police Station,34.1833,72.25, 0938-221414, dposwabi@gmail.com
+Swabi,Tordher Police Station,33.9333,72.4333, 0938-250505, dposwabi@gmail.com
+Swabi,Parmoli Police Station,34.2833,72.3167, 0938-221515, dposwabi@gmail.com
+Swabi,Marghuz Police Station,34.0667,72.5333, 0938-270606, dposwabi@gmail.com
+Swat,Saidu Sharif PS,34.75,72.35, 0946-9240360, dposwat@gmail.com
+Swat,Mingora Police Station,34.7775,72.3622, 0946-9240361, dposwat@gmail.com
+Swat,Kabal Police Station,34.7833,72.2833, 0946-9240362, dposwat@gmail.com
+Swat,Matta Police Station,34.9333,72.4167, 0946-9240363, dposwat@gmail.com
+Swat,Khwazakhela Police Station,34.8333,72.45, 0946-9240364, dposwat@gmail.com
+Swat,Madyan Police Station,35.1333,72.5333, 0946-9240365, dposwat@gmail.com
+Swat,Kalam Police Station,35.4833,72.5833, 0946-9240366, dposwat@gmail.com
+Swat,Barikot Police Station,34.65,72.2167, 0946-9240367, dposwat@gmail.com
+Shangla,Alpuri PS (Shangla),34.9,72.65, 0996-850005, dposhangla@gmail.com
+Shangla,Besham PS (Shangla),34.9167,72.8667, 0996-400101, dposhangla@gmail.com
+Buner,Daggar PS (Buner),34.5111,72.4844, 0939-510344, dpobuner@gmail.com
+Buner,Totalai PS (Buner),34.3333,72.5, 0939-510002, dpobuner@gmail.com
+Buner,Pir Baba PS (Buner),34.6167,72.4667, 0939-510003, dpobuner@gmail.com
+Malakand,Batkhela PS (Malakand),34.6167,71.9667, 0932-412351, dpolarrmalakand@gmail.com
+Malakand,Dargai PS (Malakand),34.5,71.9, 0932-413824, dpolarrmalakand@gmail.com
+Lower Dir,Timergara PS (Lower Dir),34.8281,71.84, 0944-880508, dpolowerdir@gmail.com
+Lower Dir,Chakdara PS (Lower Dir),34.6489,72.0311, 0944-880509, dpolowerdir@gmail.com
+Lower Dir,Mayar PS (Lower Dir),34.85,71.7667, 0944-880510, dpolowerdir@gmail.com
+Upper Dir,Dir City PS,35.2,71.875, 0944-881110, dpoupperdir@gmail.com
+Upper Dir,Sheringal Police Station,35.2667,72.0, 0944-881111, dpoupperdir@gmail.com
+Upper Dir,Wari Police Station,34.9833,71.9333, 0944-881112, dpoupperdir@gmail.com
+Upper Dir,Barawal Police Station,35.15,71.7333, 0944-881113, dpoupperdir@gmail.com
+Lower Chitral,Chitral City PS (Lower),35.8511,71.7889, 0943-412022, dpochitral@gmail.com
+Lower Chitral,Drosh PS (Lower),35.5583,71.7833, 0943-412211, dpochitral@gmail.com
+Lower Chitral,Bumburet PS (Lower),35.6833,71.6667, 0943-412300, dpochitral@gmail.com
+Upper Chitral,Mastuj PS (Upper),36.2792,72.5183, 0943-412501, dpouchitral@gmail.com
+Upper Chitral,Booni PS (Upper),36.2736,72.3167, 0943-412502, dpouchitral@gmail.com
+Upper Chitral,Torkhow PS (Upper),36.5,72.25, 0943-412503, dpouchitral@gmail.com
+Abbottabad,Cantt Police Station,34.1689,73.2215, 0992-921038, dpoabbottabad@gmail.com
+Abbottabad,City Police Station,34.1491,73.2185, 0992-921039, dpoabbottabad@gmail.com
+Abbottabad,Mirpur Police Station,34.1917,73.2422, 0992-380830, dpoabbottabad@gmail.com
+Abbottabad,Nawansher Police Station,34.1658,73.2653, 0992-416626, dpoabbottabad@gmail.com
+Abbottabad,Sherwan Police Station,34.1736,73.05, 0992-373009, dpoabbottabad@gmail.com
+Abbottabad,Havelian Police Station,33.9261,73.1481, 0992-922002, dpoabbottabad@gmail.com
+Abbottabad,Lora Police Station,33.8833,73.2667, 0992-464014, dpoabbottabad@gmail.com
+Abbottabad,Nathiagali Police Station,34.0694,73.3831, 0992-355102, dpoabbottabad@gmail.com
+Haripur,City Police Station Haripur,33.9946,72.9333, 0995-920015, dpoharipur@gmail.com
+Haripur,Saddar Police Station Haripur,34.0089,72.915, 0995-610115, dpoharipur@gmail.com
+Haripur,Khalabat Police Station,34.0417,72.8917, 0995-615433, dpoharipur@gmail.com
+Haripur,TIP Police Station,33.9833,72.9167, 0995-612015, dpoharipur@gmail.com
+Haripur,Khanpur Police Station,33.8111,72.9353, 0995-639015, dpoharipur@gmail.com
+Haripur,Kotnajibullah PS,33.9317,72.8467, 0995-650015, dpoharipur@gmail.com
+Haripur,Hattar Police Station,33.8833,72.85, 0995-617015, dpoharipur@gmail.com
+Haripur,Ghazi Police Station,34.0167,72.65, 0995-660015, dpoharipur@gmail.com
+Mansehra,City Police Station Mansehra,34.3314,73.1978, 0997-920031, dpomansehra@gmail.com
+Mansehra,Saddar Police Station Mansehra,34.34,73.21, 0997-920032, dpomansehra@gmail.com
+Mansehra,Baffa Police Station,34.4372,73.2167, 0997-510014, dpomansehra@gmail.com
+Mansehra,Shinkiari Police Station,34.4753,73.2736, 0997-530015, dpomansehra@gmail.com
+Mansehra,Balakot Police Station,34.5478,73.3486, 0997-501015, dpomansehra@gmail.com
+Mansehra,Kaghan Police Station,34.7833,73.5333, 0997-440115, dpomansehra@gmail.com
+Mansehra,Oghi Police Station,34.5042,73.0483, 0997-350015, dpomansehra@gmail.com
+Mansehra,Garhi Habibullah PS,34.4,73.3833, 0997-520115, dpomansehra@gmail.com
+Battagram,Battagram Police Station,34.6769,73.0242, 0997-310115, dpobattagram@gmail.com
+Battagram,Allai Police Station,34.8425,73.0233, 0997-340115, dpobattagram@gmail.com
+Battagram,Bana Police Station,34.7,73.0167, 0997-310116, dpobattagram@gmail.com
+Torghar,Judba Police Station (Torghar),34.5333,72.85, 0341-9255015, dpotorghar@gmail.com
+Torghar,Kunder Police Station (Torghar),34.6167,72.8833, 0341-9255016, dpotorghar@gmail.com
+Upper Kohistan,Dasu PS (Upper Kohistan),35.2917,73.2156, 0998-407015, dpoupperkohistan@gmail.com
+Upper Kohistan,Kandia PS (Upper Kohistan),35.4333,73.1833, 0998-407016, dpoupperkohistan@gmail.com
+Lower Kohistan,Pattan PS (Lower Kohistan),35.1333,73.0167, 0998-405015, dpolowerkohistan@gmail.com
+Lower Kohistan,Bankad PS (Lower Kohistan),35.0833,73.0333, 0998-405016, dpolowerkohistan@gmail.com
+Kolai-Palas,Palas PS (Kolai-Palas),35.0667,73.1667, 0998-408015, dpokolaipalas@gmail.com
+Kolai-Palas,Kolai PS (Kolai-Palas),34.9167,72.9833, 0998-408016, dpokolaipalas@gmail.com
+Kohat,City Police Station Kohat,33.5869,71.4428, 0922-9260218, dpokohat@gmail.com
+Kohat,Cantt Police Station Kohat,33.5786,71.4502, 0922-9260219, dpokohat@gmail.com
+Kohat,Saddar Police Station Kohat,33.5622,71.4681, 0922-9260220, dpokohat@gmail.com
+Kohat,Jungle Khel Police Station,33.5933,71.4322, 0922-9260221, dpokohat@gmail.com
+Kohat,Lachi Police Station,33.3833,71.3333, 0922-530115, dpokohat@gmail.com
+Kohat,Gumbat Police Station,33.5333,71.7167, 0922-9260223, dpokohat@gmail.com
+Kohat,Billi Tang Police Station,33.4833,71.55, 0922-9260224, dpokohat@gmail.com
+Kohat,KDA Police Station,33.5514,71.4189, 0922-9260225, dpokohat@gmail.com
+Hangu,Hangu City Police Station,33.53,71.06, 0925-621028, dpohangu@gmail.com
+Hangu,Doaba Police Station,33.4247,70.7381, 0925-625015, dpohangu@gmail.com
+Hangu,Thall Police Station,33.35,70.55, 0925-650015, dpohangu@gmail.com
+Hangu,Saman Police Station,33.5,71.1, 0925-621029, dpohangu@gmail.com
+Hangu,Saddar Police Station Hangu,33.52,71.08, 0925-621030, dpohangu@gmail.com
+Orakzai,Lower Orakzai (Kalaya) PS,33.7431,70.9575, 0925-625016, dpoorakzai@gmail.com
+Orakzai,Upper Orakzai (Ghaljo) PS,33.6667,70.6167, 0925-625017, dpoorakzai@gmail.com
+Orakzai,Dabori Police Station,33.7167,70.8333, 0925-625018, dpoorakzai@gmail.com
+Orakzai,Mishti Mela Police Station,33.7833,70.9, 0925-625019, dpoorakzai@gmail.com
+Kurram,Parachinar Police Station,33.8997,70.0994, 0926-310211, dpokurram@gmail.com
+Kurram,Sadda Police Station,33.7167,70.4167, 0926-510015, dpokurram@gmail.com
+Kurram,Alizai Police Station,33.5333,70.5667, 0926-510016, dpokurram@gmail.com
+Kurram,Dogar Police Station,33.75,70.3333, 0926-510017, dpokurram@gmail.com
+Kurram,Kharlachi Police Post,33.85,70.0167, 0926-310212, dpokurram@gmail.com
+Bannu,Bannu City Police Station,32.9889,70.6056, 0928-9270031, dpobannu@gmail.com
+Bannu,Cantt Police Station Bannu,32.9814,70.615, 0928-9270032, dpobannu@gmail.com
+Bannu,Saddar Police Station Bannu,32.975,70.63, 0928-9270033, dpobannu@gmail.com
+Bannu,Miran Shah Road PS,33.0011,70.5833, 0928-9270034, dpobannu@gmail.com
+Bannu,Mandan Police Station,32.9583,70.6528, 0928-612151, dpobannu@gmail.com
+Bannu,Domel Police Station,33.0167,70.7167, 0928-640015, dpobannu@gmail.com
+Bannu,Kakki Police Station,32.8833,70.6333, 0928-614015, dpobannu@gmail.com
+Bannu,Baka Khel Police Station,32.9167,70.5, 0928-9270035, dpobannu@gmail.com
+Lakki Marwat,Lakki City Police Station,32.6072,70.9122, 0969-538115, dpolakkimarwat@gmail.com
+Lakki Marwat,Ghazni Khel Police Station,32.4833,70.7833, 0969-531015, dpolakkimarwat@gmail.com
+Lakki Marwat,Naurang Police Station,32.7167,70.7833, 0969-511015, dpolakkimarwat@gmail.com
+Lakki Marwat,Gambila Police Station,32.7333,70.8333, 0969-510015, dpolakkimarwat@gmail.com
+Lakki Marwat,Tajori Police Station,32.55,70.5667, 0969-540015, dpolakkimarwat@gmail.com
+Lakki Marwat,Dadiwala Police Station,32.6833,70.95, 0969-530015, dpolakkimarwat@gmail.com
+North Waziristan,Miran Shah Police Station,32.9903,70.0639, 0928-311015, dponorthwaziristan@gmail.com
+North Waziristan,Mir Ali Police Station,32.95,70.2667, 0928-312015, dponorthwaziristan@gmail.com
+North Waziristan,Razmak Police Station,32.6833,69.8333, 0928-313015, dponorthwaziristan@gmail.com
+North Waziristan,Datta Khel Police Station,32.9167,69.75, 0928-311016, dponorthwaziristan@gmail.com
+North Waziristan,Spinwam Police Station,33.15,70.3333, 0928-312016, dponorthwaziristan@gmail.com
+DI Khan,City Police Station DI Khan,31.8314,70.9017, 0966-9280311, dpodikhan@gmail.com
+DI Khan,Cantt Police Station DI Khan,31.8425,70.895, 0966-9280312, dpodikhan@gmail.com
+DI Khan,Saddar Police Station DI Khan,31.8167,70.8833, 0966-9280313, dpodikhan@gmail.com
+DI Khan,University Police Station,31.8514,70.85, 0966-9280314, dpodikhan@gmail.com
+DI Khan,Paharpur Police Station,32.1039,70.9167, 0966-750215, dpodikhan@gmail.com
+DI Khan,Paroa Police Station,31.5333,70.7667, 0966-740115, dpodikhan@gmail.co
+DI Khan,Kulachi Police Station,31.9333,70.4667, 0966-760115, dpodikhan@gmail.com
+DI Khan,Daraban Police Station,31.7333,70.3333, 0966-735115, dpodikhan@gmail.com
+DI Khan,Choudhwan Police Station,31.6,70.25, 0966-736015, dpodikhan@gmail.com
+DI Khan,Yarik Police Station,32.1333,70.7167, 0966-730115, dpodikhan@gmail.com
+Tank,City Police Station Tank,32.2217,70.3792, 0963-510115, dpotank@gmail.com
+Tank,Saddar Police Station Tank,32.2333,70.4, 0963-510215, dpotank@gmail.com
+Tank,Mullazai Police Station,32.4167,70.4167, 0963-510315, dpotank@gmail.com
+Tank,Shaheed Mureed Akbar PS,32.2167,70.3667, 0963-510415, dpotank@gmail.com
+Tank,Gumal Police Station,32.1167,70.2167, 0963-510515, dpotank@gmail.com
+South Waziristan (Upper),Kaniguram Police Station,32.5167,69.8333, 0965-211015, dposwu@gmail.com
+South Waziristan (Upper),Ladha Police Station,32.5833,69.8667, 0965-211016, dposwu@gmail.com
+South Waziristan (Upper),Makeen Police Station,32.6167,69.9667, 0965-211017, dposwu@gmail.com
+South Waziristan (Upper),Sararogha Police Station,32.5,70.1, 0965-211018, dposwu@gmail.com
+South Waziristan (Upper),Tiarza Police Station,32.4333,69.9167, 0965-211019, dposwu@gmail.com
+South Waziristan (Lower),Wana Police Station,32.3,69.5667, 0965-210015, dposwl@gmail.com
+South Waziristan (Lower),Azam Warsak Police Station,32.2833,69.4167, 0965-210016, dposwl@gmail.com
+South Waziristan (Lower),Angoor Adda Police Station,32.3333,69.2167, 0965-210017, dposwl@gmail.com
+South Waziristan (Lower),Shakai Police Station,32.4667,69.6667, 0965-210018, dposwl@gmail.com
+South Waziristan (Lower),Toi Khullah Police Station,32.1333,69.6, 0965-210019, dposwl@gmail.com
+Sukkur,SSP Office Sukkur,27.7144,68.8489,-9310534,ssp.sukkur@sindhpolice.gov.pk
+Sukkur,PS A-Section (City),27.7112,68.851,-3418050,a-section.suk@sindhpolice.gov.pk 
+Sukkur,PS B-Section (City),27.7055,68.8421,-9310211,b-section.suk@sindhpolice.gov.pk
+Sukkur,PS C-Section (City),27.7012,68.8521,-3100322,c-section.suk@sindhpolice.gov.pk
+Sukkur,PS Rohri,27.6911,68.8925,-5334177,rohri.ps@sindhpolice.gov.pk
+Sukkur,PS Pano Akil,28.0125,69.112,-5690312,panoakil.ps@sindhpolice.gov.pk
+Sukkur,PS New Pano Akil,28.015,69.115,-3151330,newpano.ps@sindhpolice.gov.pk
+Sukkur,PS Saleh Pat,27.6521,69.3015,-3156885,salehpat.ps@sindhpolice.gov.pk
+Sukkur,PS Kandhra,27.654,68.9122,-3131442,kandhra.ps@sindhpolice.gov.pk
+Sukkur,PS Bagarji,27.761,68.7512,-3810653,bagarji.ps@sindhpolice.gov.pk
+Khairpur,SSP Office Khairpur,27.5262,68.7511,-9280296,ssp.khairpur@sindhpolice.gov.pk
+Khairpur,PS A-Section (City),27.524,68.755,-9280297,a-section.khp@sindhpolice.gov.pk
+Khairpur,PS B-Section (City),27.521,68.745,-8356742,b-section.khp@sindhpolice.gov.p
+Khairpur,PS Gambat,27.3522,68.5211,-1881950,gambat.ps@sindhpolice.gov.pk
+Khairpur,PS Pir Jo Goth,27.585,68.612,-3138936,pirjogoth.ps@sindhpolice.gov.pk
+Khairpur,PS Kot Diji,27.3421,68.705,-9280296,kotdiji.ps@sindhpolice.gov.pk
+Khairpur,PS Thari Mirwah,26.9122,68.5122,-720162,thari.ps@sindhpolice.gov.pk
+Khairpur,PS Faiz Ganj,27.121,68.1511,-610173,faizganj.ps@sindhpolice.gov.pk
+Khairpur,PS Kumb,27.321,68.4522,-3134775,kumb.ps@sindhpolice.gov.pk
+Shikarpur,SSP Office Shikarpur,27.9572,68.6322,-5831179,ssp.shikarpur@sindhpolice.gov.pk
+Shikarpur,PS New Fojdari,27.957,68.632,-3404423,fojdari.shp@sindhpolice.gov.pk
+Shikarpur,PS Lakhi Gate,27.9525,68.6385,-7554179,lakhigate.shp@sindhpolice.gov.pk
+Shikarpur,PS Stuart Ganj,27.949,68.641,-5709074,stuart.shp@sindhpolice.gov.pk
+Shikarpur,PS Khanpur,28.021,68.712,-540754,khanpur.shp@sindhpolice.gov.pk
+Shikarpur,PS Garhi Yasin,27.9055,68.5122,-3555476,garhiyasin.shp@sindhpolice.gov.pk
+Shikarpur,PS Lakhi Ghulam Shah,27.851,68.7011,-510856,lakhi.ps@sindhpolice.gov.pk
+Shikarpur,PS Dakhan,27.8122,68.451,-3831863,dakhan.ps@sindhpolice.gov.pk
+Shikarpur,PS Rustam,27.9122,68.8522,-3152441,rustam.ps@sindhpolice.gov.pk
+Badin,SSP Office Badin,24.6558,68.8381,0297-920044,ssp.badin@sindhpolice.gov.pk
+Badin,PS Matli,25.0414,68.6575,0300-8376221,digphyderabad@gmail.com
+Badin,PS Tando Bago,24.7865,68.9664,0300-3022692,ssp.badin@sindhpolice.gov.pk
+Badin,PS Golarchi,24.6975,68.5336,0297-920044,ssp.badin@sindhpolice.gov.pk
+Badin,PS Badin,24.656,68.839,0330-0224888,ssp.badin@sindhpolice.gov.pk
+Badin,PS Kario Ganhwar,24.7472,68.4903,0300-3041700,ssp.badin@sindhpolice.gov.pk
+Badin,PS Tando Ghulam Ali,25.1147,68.8778,0346-2411707,ssp.badin@sindhpolice.gov.pk
+Badin,PS Khoski,24.5822,69.1333,0331-2527351,ssp.badin@sindhpolice.gov.pk
+Badin,PS Pangrio,24.6361,69.1991,0333-3888089,ssp.badin@sindhpolice.gov.pk
+Badin,PS Kandhan,24.4764,68.9864,0300-9251144,ssp.badin@sindhpolice.gov.pk
+Badin,PS Khorwah,24.5244,68.3475,0301-3568935,ssp.badin@sindhpolice.gov.pk
+Badin,PS Rajo Khanani,24.9819,68.8683,0311-3855569,ssp.badin@sindhpolice.gov.pk
+Badin,PS Gulab Laghari,25.2667,68.8833,0300-3015419,ssp.badin@sindhpolice.gov.pk
+Badin,PS Nindo Shah,24.5761,68.95,0300-3071350,ssp.badin@sindhpolice.gov.pk
+Badin,PS Talhar,24.8833,68.8167,0304-9385251,ssp.badin@sindhpolice.gov.pk
+Sujawal,SSP Office Sujawal,24.6053,68.0761,0298-510544,sspsujawal@gmail.com
+Sujawal,PS Sujawal,24.6053,68.0761,0298-510544,sspsujawal@gmail.com
+Sujawal,PS Jati,24.3544,68.2662,0300-3094761,sspsujawal@gmail.com
+Sujawal,PS Mirpur Bathoro,24.7333,68.25,0344-8044151,sspsujawal@gmail.com
+Sujawal,PS Darro,24.7936,68.1797,0300-3430912,sspsujawal@gmail.com
+Sujawal,PS Chuhar Jamali,24.3833,67.9833,0333-2800551,sspsujawal@gmail.com
+Sujawal,PS Ladiun,24.2753,68.1394,0315-3680758,sspsujawal@gmail.com
+Sujawal,PS Jhoke Sharif,24.7356,68.0833,0349-3248281,sspsujawal@gmail.com
+Sujawal,PS Banno,24.8464,68.2217,0348-3197075,sspsujawal@gmail.com
+Sujawal,PS Shah Bunder,24.1667,67.9167,0300-3094761,sspsujawal@gmail.com
+Thatta,SSP Office Thatta,24.75,67.8944,0317-3199967,protosspthatta@gmail.com
+Thatta,PS Thatta,24.7461,67.9242,0305-9009008,protosspthatta@gmail.com
+Thatta,PS Makli,24.7547,67.8953,0310-2516184,protosspthatta@gmail.com
+Thatta,PS Gharo,24.7431,67.5847,0300-3370300,protosspthatta@gmail.com
+Thatta,PS Dhabeji,24.8106,67.5022,0333-2629824,protosspthatta@gmail.com
+Thatta,PS Mirpur Sakro,24.55,67.6333,0321-3081234,protosspthatta@gmail.com
+Thatta,PS Keenjhar,24.9333,68.05,0300-3443442,protosspthatta@gmail.com
+Thatta,PS Jhimpir,25.0333,67.9833,0302-2156052,protosspthatta@gmail.com
+Thatta,PS Jherruck,25.05,68.2667,0305-3384460,protosspthatta@gmail.com
+Thatta,PS Garho,24.4167,67.6333,0300-3992434,protosspthatta@gmail.com
+Thatta,PS Ghorabari,24.5833,67.75,0306-3057192,protosspthatta@gmail.com
+Thatta,PS Keti Bunder,24.1333,67.45,0315-3380914,protosspthatta@gmail.com
+Rawalpindi,PS Rawalpindi City,33.6205,73.0551,051-9334688,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Ganjmandi,33.6152,73.0515,051-9334366,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Pirwadhai,33.6334,73.0402,051-9334559,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Ratta Amral,33.6258,73.0455,051-9334844,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Waris Khan,33.6111,73.0722,051-9334344,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Banni,33.6189,73.0645,051-9334455,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS New Town,33.6385,73.0768,051-9290286,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Sadiqabad,33.6312,73.0895,051-9334899,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Civil Lines,33.5936,73.0674,051-9286039,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Airport,33.5975,73.1022,051-9280333,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Morgah,33.5488,73.0855,051-9334848,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Cantt,33.5922,73.0544,051-9270652,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS R.A. Bazar,33.5855,73.0488,051-9270653,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Westridge,33.6015,73.0255,051-9334349,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Naseerabad,33.6155,73.0088,051-9334114,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Race Course,33.5888,73.0335,051-9334088,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Saddar Barooni,33.5355,73.0488,051-9292856,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Rawat,33.4988,73.1955,051-3595100,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Chountra,33.3555,72.9555,051-4673181,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Taxila,33.7455,72.8255,051-9314355,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Wah Cantt,33.7755,72.7255,051-9055232,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Wah Saddar,33.7655,72.7555,051-9330005,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Gujar Khan,33.2555,73.3055,051-9330013,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Mandra,33.3755,73.2555,051-3591333,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Jatli,33.1555,73.1555,051-3556010,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Kahuta,33.5855,73.3855,051-3311056,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Kallar Syedan,33.4155,73.3655,051-9330009,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Murree,33.9088,73.3915,051-3756632,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Kotli Sattian,33.7955,73.5255,051-3356014,cpo.rwp@punjabpolice.gov.pk
+Rawalpindi,PS Women,33.5922,73.0615,051-9292832,cpo.rwp@punjabpolice.gov.pk
+Attock,PS City Attock,33.7667,72.36,057-9316039,dpo.att@punjabpolice.gov.pk
+Attock,PS Saddar Attock,33.755,72.35,057-9316038,dpo.att@punjabpolice.gov.pk
+Attock,PS Attock Khurd,33.886,72.245,0336-9600405,dpo.att@punjabpolice.gov.pk
+Attock,PS Hazro,33.91,72.49,057-2311128,dpo.att@punjabpolice.gov.pk
+Attock,PS Rangoo,33.945,72.58,057-2651071,dpo.att@punjabpolice.gov.pk
+Attock,PS City Hassanabdal,33.82,72.69,057-2520900,dpo.att@punjabpolice.gov.pk
+Attock,PS Saddar Hassanabdal,33.815,72.71,057-2520500,dpo.att@punjabpolice.gov.pk
+Attock,PS Fateh Jang,33.5667,72.6417,057-2210502,dpo.att@punjabpolice.gov.pk
+Attock,PS Bahtar,33.645,72.72,057-2741024,dpo.att@punjabpolice.gov.pk
+Attock,PS New Airport,33.55,72.825,057-2211100,dpo.att@punjabpolice.gov.pk
+Attock,PS Pindi Gheb,33.24,72.27,057-2352948,dpo.att@punjabpolice.gov.pk
+Attock,PS Basal,33.515,72.315,057-2630100,dpo.att@punjabpolice.gov.pk
+Attock,PS Jand,33.4333,72.0167,057-2621097,dpo.att@punjabpolice.gov.pk
+Attock,PS Injra,33.165,71.745,057-2342038,dpo.att@punjabpolice.gov.pk
+Jhelum,PS Jhelum City,32.9344,73.7251,0544-9270048,dpo.jm@punjabpolice.gov.pk
+Jhelum,PS Civil Lines,32.9288,73.715,0544-9270036,dpo.jm@punjabpolice.gov.pk
+Jhelum,PS Saddar,32.915,73.71,0544-9270047,dpo.jm@punjabpolice.gov.pk
+Jhelum,PS Dina,33.0294,73.6019,0544-280245,dpo.jm@punjabpolice.gov.pk
+Jhelum,PS Sohawa,33.125,73.43,0544-710591,dpo.jm@punjabpolice.gov.pk
+Jhelum,PS Pind Dadan Khan,32.5833,73.05,0544-210510,dpo.jm@punjabpolice.gov.pk
+Jhelum,PS Jalal Pur Sharif,32.6583,73.4,0544-786020,dpo.jm@punjabpolice.gov.pk
+Jhelum,PS Lilla,32.5333,72.8,0544-217510,dpo.jm@punjabpolice.gov.pk
+Jhelum,PS Mangla Cantt,33.1436,73.642,0544-639999,dpo.jm@punjabpolice.gov.pk
+Jhelum,PS Chotala,32.85,73.55,0333-0924624,dpo.jm@punjabpolice.gov.pk
+Jhelum,PS Domeli,33.01,73.35,0544-680720,dpo.jm@punjabpolice.gov.pk
+Chakwal,PS City Chakwal,32.9328,72.8622,0543-553535,dpo.ckl@punjabpolice.gov.pk
+Chakwal,PS Saddar Chakwal,32.928,72.855,0543-553535,dpo.ckl@punjabpolice.gov.pk
+Chakwal,PS Kallar Kahar,32.7797,72.7058,0543-588003,dpo.ckl@punjabpolice.gov.pk
+Chakwal,PS Choa Saidan Shah,32.7208,72.9861,0543-580600,dpo.ckl@punjabpolice.gov.pk
+Chakwal,PS Dhudial,33.0642,72.9692,0543-591143,dpo.ckl@punjabpolice.gov.pk
+Chakwal,PS Neela,33.1664,72.7739,0543-596006,dpo.ckl@punjabpolice.gov.pk
+Chakwal,PS Dhuman,32.8875,72.6367,0543-580707,dpo.ckl@punjabpolice.gov.pk
+Chakwal,PS City Talagang,32.9125,72.4219,0543-410937,dpo.ckl@punjabpolice.gov.pk
+Chakwal,PS Saddar Talagang,32.905,72.41,0543-410935,dpo.ckl@punjabpolice.gov.pk
+Chakwal,PS Lawa,32.6586,71.9575,0543-481016,dpo.ckl@punjabpolice.gov.pk
+Chakwal,PS Tamman,32.9667,72.0667,0543-411030,dpo.ckl@punjabpolice.gov.pk
+Murree,PS Murree (Main),33.9071,73.3916,051-3756632,cpo.rwp@punjabpolice.gov.pk
+Murree,PS Patriata,33.878,73.456,051-9269089,cpo.rwp@punjabpolice.gov.pk
+Murree,PS Phagwari,33.968,73.5015,0336-9600508,cpo.rwp@punjabpolice.gov.pk
+Murree,PS Kotli Sattian,33.799,73.5265,051-3356014,cpo.rwp@punjabpolice.gov.pk
+Talagang,PS City Talagang,32.9125,72.4219,0543-410937,dpo.tlg@punjabpolice.gov.pk
+Talagang,PS Saddar Talagang,32.905,72.41,0543-410933,dpo.tlg@punjabpolice.gov.pk
+Talagang,PS Lawa,32.6586,71.9575,0543-483103,dpo.tlg@punjabpolice.gov.pk
+Talagang,PS Tamman,32.9667,72.0667,0543-460010,dpo.tlg@punjabpolice.gov.pk
+Talagang,PS Multan Khurd,32.8833,72.1167,0543-463001,dpo.tlg@punjabpolice.gov.pk
+Mianwali,PS City Mianwali,32.5839,71.537,0459-920070,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Saddar Mianwali,32.571,71.52,0459-920071,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Musa Khel,32.6343,71.7483,0459-394011,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Wan Bhachran,32.4158,71.6945,0459-396050,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Chakrala,32.8398,71.8546,0459-393040,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Pai Khel,32.7844,71.5855,0459-380459,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Daud Khel,32.8709,71.5726,0459-392400,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Mochh,32.7533,71.5164,0459-380009,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Chhidru,32.5458,71.7761,0459-803434,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Pir Pahai,32.7012,71.8214,0459-800520,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Piplan,32.2867,71.3653,0459-201074,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Kundian,32.4552,71.4725,0459-241004,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Harnoli,32.28,71.554,0459-296074,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Esa Khel,32.6738,71.2785,0459-285021,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Kamar Mashani,32.8427,71.3533,0459-397504,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Kalabagh,32.961,71.5456,0459-395807,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Makarwal,32.8631,71.1611,0459-384174,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Chapri,32.9804,71.3341,0459-806550,dpo.mwi@punjabpolice.gov.pk
+Mianwali,PS Bhangi Khel,33.1502,71.2655,0922-211582,dpo.mwi@punjabpolice.gov.pk
+Bhakkar,PS City Bhakkar,31.6285,71.0664,0453-9200435,dpo.bkr@punjabpolice.gov.pk
+Bhakkar,PS Saddar Bhakkar,31.632,71.055,0453-9200434,dpo.bkr@punjabpolice.gov.pk
+Bhakkar,PS Sarai Muhajir,31.4886,71.4172,0453-434062,dpo.bkr@punjabpolice.gov.pk
+Bhakkar,PS City Darya Khan,31.7915,71.1042,0453-252926,dpo.bkr@punjabpolice.gov.pk
+Bhakkar,PS Saddar Darya Khan,31.785,71.12,0453-253226,dpo.bkr@punjabpolice.gov.pk
+Bhakkar,PS Dullewala,31.8413,71.4371,0453-445088,dpo.bkr@punjabpolice.gov.pk
+Bhakkar,PS Kallur Kot,32.1558,71.2618,0453-200922,dpo.bkr@punjabpolice.gov.pk
+Bhakkar,PS Jandanwala,32.0336,71.3283,0453-440153,dpo.bkr@punjabpolice.gov.pk
+Bhakkar,PS Mankera,31.3895,71.4406,0453-410003,dpo.bkr@punjabpolice.gov.pk
+Bhakkar,PS Haidarabad,31.345,71.72,0453-520054,dpo.bkr@punjabpolice.gov.pk
+Bhakkar,PS Behal,31.5455,71.1325,0333-8041126,dpo.bkr@punjabpolice.gov.pk
+Khushab,PS City Khushab,32.2961,72.3524,0454-712222,dpo.ksb@punjabpolice.gov.pk
+Khushab,PS Jauharabad,32.29,72.27,0454-920137,dpo.ksb@punjabpolice.gov.pk
+Khushab,PS Saddar Jauharabad,32.285,72.285,0454-920023,dpo.ksb@punjabpolice.gov.pk
+Khushab,PS Katha Saghral,32.5201,72.4347,0454-751010,dpo.ksb@punjabpolice.gov.pk
+Khushab,PS Mitha Tiwana,32.25,72.11,0454-730010,dpo.ksb@punjabpolice.gov.pk
+Khushab,PS Quaidabad,32.4491,71.9366,0454-770915,dpo.ksb@punjabpolice.gov.pk
+Khushab,PS Naushera,32.5512,72.1481,0454-610110,dpo.ksb@punjabpolice.gov.pk
+Khushab,PS Noor Pur Thal,31.8797,71.8842,0454-850910,dpo.ksb@punjabpolice.gov.pk
+Khushab,PS Jorra Kalan,32.18,71.95,0454-730011,dpo.ksb@punjabpolice.gov.pk
+Sargodha,PS City Sargodha,32.0833,72.6711,048-9230741,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Cantt,32.053,72.668,048-9230420,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Satellite Town,32.065,72.7,048-3221879,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Sajid Shaheed,32.061,72.652,048-9230420,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Factory Area,32.095,72.658,048-9230329,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Urban Area,32.072,72.685,048-9230740,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Saddar Sargodha,32.035,72.645,048-9230137,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Jhal Chakian,32.105,72.585,0483-795420,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Bhagtanwala,32.015,72.825,0483-780010,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Kirana,32.022,72.605,0483-782010,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Atta Shaheed,32.145,72.695,0483-794320,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS City Bhalwal,32.2647,72.9031,048-9233026,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Saddar Bhalwal,32.258,72.885,048-9233025,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Bhera,32.4833,72.9167,048-6690519,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Phularwan,32.352,73.015,048-6610509,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Miani,32.5833,73.0833,048-67996610,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Kot Momin,32.193,73.029,048-6681632,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Midh Ranjha,32.125,73.165,048-6871229,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Laksian,32.185,72.815,048-6886170,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Shahpur City,32.3167,72.4667,048-6310127,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Shahpur Saddar,32.2833,72.45,048-6310503,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Jhawarian,32.405,72.555,048-6799510,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Sahiwal,31.975,72.3333,048-6786004,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Sillanwali,32.015,72.535,048-6532010,dpo.sgd@punjabpolice.gov.pk
+Sargodha,PS Shah Nikdar,31.855,72.385,0483-003642,dpo.sgd@punjabpolice.gov.pk
+Gujrat,PS A Division,32.5731,74.0789,053-9260020,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS B Division,32.5731,74.0789,053-3523447,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Larry Adda,32.5731,74.0789,053-3726795,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Civil Lines,32.5731,74.0789,053-3727294,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Shaheen Chowk,32.5731,74.0789,053-3706966,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS City Jalal Pur Jattan,32.6416,74.2081,053-3592123,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Sadar Jalal Pur Jattan,32.6416,74.2081,053-3592124,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Kunjah,32.5286,73.9744,0348-3381700,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Tanda,32.7025,74.2017,053-3586847,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Karianwala,32.6644,74.0372,053-3580121,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Industrial Area Phase II,32.5731,74.0789,0345-6920567,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Mangowal,32.5186,73.8644,053-3545420,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Doulat Nagar,32.6967,74.0733,053-3572233,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS City Lalamusa,32.7017,73.9583,053-7510574,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Sadar Lalamusa,32.7017,73.9583,053-7510613,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Sadar Gujrat,32.5731,74.0789,053-3705427,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Rehmania,32.5731,74.0789,053-3568616,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Kharian Cantt,32.8136,73.8825,053-7610910,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Sadar Kharian,32.8136,73.8825,053-9240156,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Dinga,32.6397,73.7178,053-7401509,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Guliana,32.8081,74.0536,053-7588800,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Kakrali,32.8808,74.1306,053-7641810,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS City Sarai Alamgir,32.9011,73.7547,0544-652625,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Sadar Sarai Alamgir,32.9011,73.7547,0544-285944,dpo.grt@punjabpolice.gov.pk
+Gujrat,PS Bolani,32.8553,73.7022,0544-662223,dpo.grt@punjabpolice.gov.pk
+Mandi Bahauddin,PS City Mandi Bahauddin,32.5872,73.4912,0546-502322,dpo.mbd@punjabpolice.gov.pk
+Mandi Bahauddin,PS Saddar Mandi Bahauddin,32.5872,73.4912,0546-503422,dpo.mbd@punjabpolice.gov.pk
+Mandi Bahauddin,PS Civil Lines,32.5872,73.4912,0546-502621,dpo.mbd@punjabpolice.gov.pk
+Mandi Bahauddin,PS Phalia,32.4312,73.5786,0546-591122,dpo.mbd@punjabpolice.gov.pk
+Mandi Bahauddin,PS Bhagat,32.4167,73.4,0546-589133,dpo.mbd@punjabpolice.gov.pk
+Mandi Bahauddin,PS Pahrianwali,32.4639,73.7197,0546-597122,dpo.mbd@punjabpolice.gov.pk
+Mandi Bahauddin,PS Malakwal,32.5539,73.2128,0546-540122,dpo.mbd@punjabpolice.gov.pk
+Mandi Bahauddin,PS Miana Gondal,32.4372,73.3081,0546-545222,dpo.mbd@punjabpolice.gov.pk
+Mandi Bahauddin,PS Gojra,32.5025,73.3444,0546-544122,dpo.mbd@punjabpolice.gov.pk
+Mandi Bahauddin,PS Qadirabad,32.32,73.53,0546-541122,dpo.mbd@punjabpolice.gov.pk
+Hafizabad,PS City Hafizabad,32.0684,73.6861,0547-523315,dpo.hfd@punjabpolice.gov.pk
+Hafizabad,PS Saddar Hafizabad,32.072,73.695,0547-523316,dpo.hfd@punjabpolice.gov.pk
+Hafizabad,PS Kassoke,32.1481,73.8153,0547-540316,dpo.hfd@punjabpolice.gov.pk
+Hafizabad,PS Vanike Tarar,32.2281,73.5583,0547-543015,dpo.hfd@punjabpolice.gov.pk
+Hafizabad,PS Jalalpur Bhattian,32.0519,73.3556,0547-500115,dpo.hfd@punjabpolice.gov.pk
+Hafizabad,PS Kaleke Mandi,31.9567,73.6192,0547-531115,dpo.hfd@punjabpolice.gov.pk
+Hafizabad,PS Pindi Bhattian City,31.895,73.273,0547-500215,dpo.hfd@punjabpolice.gov.pk
+Hafizabad,PS Pindi Bhattian Saddar,31.902,73.285,0547-500815,dpo.hfd@punjabpolice.gov.pk
+Hafizabad,PS Sukheke,31.8481,73.5042,0547-535315,dpo.hfd@punjabpolice.gov.pk
+Wazirabad,PS City Wazirabad,32.4411,74.1195,055-6600021,dpo.wzd@punjabpolice.gov.pk
+Wazirabad,PS Saddar Wazirabad,32.435,74.13,055-6602321,dpo.wzd@punjabpolice.gov.pk
+Wazirabad,PS Ahmad Nagar,32.3386,73.9611,055-6671120,dpo.wzd@punjabpolice.gov.pk
+Wazirabad,PS Ali Pur Chatha,32.2667,73.8167,055-6332121,dpo.wzd@punjabpolice.gov.pk
+Wazirabad,PS Sohdra,32.4856,74.1783,055-6625121,dpo.wzd@punjabpolice.gov.pk
+Wazirabad,PS Ghakhar Mandi,32.3022,74.15,055-3882221,dpo.wzd@punjabpolice.gov.pk
+Lahore,PS Anarkali,31.5678,74.3081,042-99210082,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Lohari Gate,31.5794,74.3101,042-37651010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Lower Mall,31.5714,74.3056,042-37351010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Islampura,31.5612,74.2954,042-37111010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Mozang,31.5512,74.3214,042-36311010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Civil Lines,31.5528,74.3312,042-99200421,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Race Course,31.5456,74.3389,042-99200424,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Gulberg,31.5112,74.3524,042-35711010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Ghalib Market,31.5189,74.3489,042-35751010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Model Town,31.4812,74.3312,042-35831010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Garden Town,31.4989,74.3189,042-35851010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Faisal Town,31.4824,74.3056,042-35171010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Muslim Town,31.5089,74.3224,042-35861010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Iqbal Town,31.5214,74.2812,042-37811010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Wahdat Colony,31.5056,74.2989,042-37581010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Gulshan-e-Ravi,31.5412,74.2824,042-37411010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Samanabad,31.5389,74.3012,042-37551010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Sabzazar,31.5224,74.2612,042-37431010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Johar Town,31.4689,74.2856,042-35181010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Township,31.4489,74.3112,042-35111010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Defense (A),31.4812,74.3756,042-35721010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Defense (B),31.4656,74.4124,042-35741010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Defense (C),31.4512,74.4589,042-35891010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS North Cantt,31.5612,74.3856,042-36611010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS South Cantt,31.5289,74.4012,042-36651010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Sarwar Road,31.5412,74.3712,042-99220082,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Barki,31.4989,74.5212,042-36581010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Raiwind,31.2512,74.2124,042-35391010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Chung,31.4124,74.1956,042-35311010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Manga Mandi,31.3012,74.0689,042-35381010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Shahdara,31.6212,74.2889,042-37911010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Misri Shah,31.5956,74.3389,042-37611010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Mughalpura,31.5656,74.3689,042-36811010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Harbanspura,31.5589,74.4212,042-36541010,dig.ops.lhr@punjabpolice.gov.pk
+Lahore,PS Baghbanpura,31.5812,74.3812,042-36821010,dig.ops.lhr@punjabpolice.gov.pk
+Kasur,PS City Kasur,31.1179,74.4408,049-9239022,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS B-Division Kasur,31.125,74.45,049-9239023,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS Saddar Kasur,31.105,74.435,049-9239025,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS Ganda Singh Wala,31.095,74.52,049-2715015,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS Raja Jang,31.2214,74.2589,049-2361015,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS Khudian Khas,30.985,74.275,049-2780015,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS Mustafabad,31.2856,74.3724,049-2371015,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS Chunian,30.9639,73.9806,049-4310315,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS City Chunian,30.97,73.99,049-4310515,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS Changa Manga,31.085,73.975,049-4381015,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS Elahabad,30.765,73.935,049-4450115,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS Kanganpur,30.7694,74.125,049-4460015,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS City Pattoki,31.0214,73.8528,049-4421015,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS Saddar Pattoki,31.015,73.845,049-4421415,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS Phool Nagar,31.1456,73.895,049-4510015,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS Sarai Mughal,31.035,73.695,049-4441015,dpo.ksr@punjabpolice.gov.pk
+Kasur,PS Kot Radha Kishan,31.1714,74.1014,049-2385015,dpo.ksr@punjabpolice.gov.pk
+Nankana Sahib,PS City Nankana,31.4485,73.7125,056-2874315,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Saddar Nankana,31.455,73.72,056-2875115,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Mangtanwala,31.3533,73.8361,056-2731115,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Warburton,31.5456,73.8342,056-2735115,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Rehanwala,31.385,73.655,056-2878115,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS City Shah Kot,31.5714,73.4856,056-2810115,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Saddar Shah Kot,31.582,73.495,056-2810015,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Bahalike,31.505,73.555,0348-1153415,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS City Sangla Hill,31.7189,73.3889,056-2830015,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Saddar Sangla Hill,31.725,73.4,056-2831015,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Safdarabad,31.7214,73.5714,056-3710115,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS City Nankana,31.4485,73.7125,056-2874315,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Saddar Nankana,31.455,73.72,056-2875115,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Mangtanwala,31.3533,73.8361,056-2731115,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Warburton,31.5456,73.8342,056-2735115,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Rehanwala,31.385,73.655,056-2878115,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS City Shah Kot,31.5714,73.4856,056-2810115,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Saddar Shah Kot,31.582,73.495,056-2810015,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Bahalike,31.505,73.555,0348-1153415,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS City Sangla Hill,31.7189,73.3889,056-2830015,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Saddar Sangla Hill,31.725,73.4,056-2831015,dpo.nks@punjabpolice.gov.pk
+Nankana Sahib,PS Safdarabad,31.7214,73.5714,056-3710115,dpo.nks@punjabpolice.gov.pk
+Gujranwala,PS City Gujranwala,32.1617,74.1883,055-9200652,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Civil Lines,32.155,74.195,055-9200632,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Model Town,32.175,74.21,055-9230147,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Satellite Town,32.148,74.205,055-9230143,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Cantt,32.2214,74.1489,055-9201255,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Saddar Gujranwala,32.135,74.175,055-9200635,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Aroop,32.1856,74.2412,055-9230146,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Dhulle,32.195,74.185,055-9200634,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Baghbanpura,32.1689,74.2212,055-9200653,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Kotwali,32.1589,74.1812,055-9200651,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Sabzi Mandi,32.1389,74.2156,055-9201245,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Peoples Colony,32.1289,74.1989,055-9230145,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Garjakh,32.1512,74.1612,055-9200633,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Qila Didar Singh,32.1324,74.0812,055-4711122,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Ladhewala Warraich,32.1812,74.1212,055-4556100,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Kamoke City,31.9756,74.225,055-6811222,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Kamoke Saddar,31.9689,74.2389,055-6811422,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Eminabad,32.0412,74.2589,055-6661122,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Nowshera Virkan,31.9612,73.9712,055-6761122,dpo.grw@punjabpolice.gov.pk
+Gujranwala,PS Tatlay Aali,32.0512,74.0212,055-6711122,dpo.grw@punjabpolice.gov.pk
+Narowal,PS City Narowal,32.1014,74.8789,0542-411315,dpo.nrw@punjabpolice.gov.pk
+Narowal,PS Saddar Narowal,32.112,74.895,0542-413115,dpo.nrw@punjabpolice.gov.pk
+Narowal,PS Baddomalhi,31.9825,74.6642,0542-431115,dpo.nrw@punjabpolice.gov.pk
+Narowal,PS Rayya Khas,32.0512,74.7214,0542-435115,dpo.nrw@punjabpolice.gov.pk
+Narowal,PS Qila Ahmedabad,32.2214,74.7856,0542-538115,dpo.nrw@punjabpolice.gov.pk
+Narowal,PS City Shakargarh,32.2612,75.155,0542-451115,dpo.nrw@punjabpolice.gov.pk
+Narowal,PS Saddar Shakargarh,32.2589,75.1612,0542-451415,dpo.nrw@punjabpolice.gov.pk
+Narowal,PS Kot Nainan,32.3214,75.0512,0542-441115,dpo.nrw@punjabpolice.gov.pk
+Narowal,PS Noor Kot,32.3589,74.9812,0542-475115,dpo.nrw@punjabpolice.gov.pk
+Narowal,PS Zafarwal,32.3456,74.9014,0542-531115,dpo.nrw@punjabpolice.gov.pk
+Narowal,PS Dhamthal,32.2512,74.8812,0542-535115,dpo.nrw@punjabpolice.gov.pk
+Faisalabad,PS Kotwali,31.418,73.079,041-9200234,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Civil Lines,31.425,73.085,041-9200235,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Gulberg,31.4012,73.0512,041-9230105,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Jhang Bazar,31.4124,73.0712,041-9200240,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Sargodha Road,31.4456,73.0689,041-9230106,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Mansoorabad,31.4389,73.1112,041-9200236,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Madina Town,31.415,73.125,041-9220311,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Peoples Colony,31.4022,73.1089,041-9220310,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Batala Colony,31.3912,73.1012,041-9220312,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS D-Type Colony,31.3756,73.0856,041-9220314,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Samanabad,31.3889,73.065,041-9220315,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Factory Area,31.4012,73.0812,041-9200237,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Ghulam Muhammad Abad,31.4289,73.0412,041-9230104,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Nishatabad,31.4612,73.0912,041-9230107,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Saddar Faisalabad,31.3512,73.0712,041-9220318,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Thikriwala,31.3989,72.9312,041-2558115,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Chak Jhumra,31.5689,73.1812,041-8761122,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Sahianwala,31.6412,73.1512,041-8771122,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Jaranwala City,31.3356,73.4189,041-4311022,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Jaranwala Saddar,31.325,73.4312,041-4311122,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Khurrianwala,31.5012,73.2689,041-4361122,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Sammundri City,31.065,72.9589,041-3421122,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Sammundri Saddar,31.0512,72.9412,041-3421422,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Tandlianwala City,31.0356,73.1312,041-3441122,dpo.fsd@punjabpolice.gov.pk
+Faisalabad,PS Tandlianwala Saddar,31.0212,73.1189,041-3441422,dpo.fsd@punjabpolice.gov.pk
+Chiniot,PS City Chiniot,31.72,72.9789,047-9210335,dpo.cht@punjabpolice.gov.pk
+Chiniot,PS Saddar Chiniot,31.71,72.985,047-9210336,dpo.cht@punjabpolice.gov.pk
+Chiniot,PS Chenab Nagar (Rabwah),31.7589,72.915,047-6212115,dpo.cht@punjabpolice.gov.pk
+Chiniot,PS Lalian,31.8156,72.7956,047-6101115,dpo.cht@punjabpolice.gov.pk
+Chiniot,PS Barana,31.6212,72.785,047-6601115,dpo.cht@punjabpolice.gov.pk
+Chiniot,PS Bhowana,31.565,72.6512,047-6331115,dpo.cht@punjabpolice.gov.pk
+Chiniot,PS Kanwenwala,31.6812,72.8212,0348-1153434,dpo.cht@punjabpolice.gov.pk
+Chiniot,PS Langar Makhdoom,31.845,72.6112,047-6511115,dpo.cht@punjabpolice.gov.pk
+Toba Tek Singh,PS City Toba,31.135,72.4828,046-2512315,dpo.tts@punjabpolice.gov.pk
+Toba Tek Singh,PS Saddar Toba,31.145,72.495,046-2512115,dpo.tts@punjabpolice.gov.pk
+Toba Tek Singh,PS Chuttiana,31.065,72.585,046-2531015,dpo.tts@punjabpolice.gov.pk
+Toba Tek Singh,PS Rajana,30.985,72.615,046-2561115,dpo.tts@punjabpolice.gov.pk
+Toba Tek Singh,PS City Gojra,31.1489,72.6833,046-3511315,dpo.tts@punjabpolice.gov.pk
+Toba Tek Singh,PS Saddar Gojra,31.155,72.695,046-3511115,dpo.tts@punjabpolice.gov.pk
+Toba Tek Singh,PS Nawan Lahore,31.2512,72.7112,046-3531115,dpo.tts@punjabpolice.gov.pk
+Toba Tek Singh,PS City Kamalia,30.7256,72.645,046-3411315,dpo.tts@punjabpolice.gov.pk
+Toba Tek Singh,PS Saddar Kamalia,30.7189,72.6589,046-3411115,dpo.tts@punjabpolice.gov.pk
+Toba Tek Singh,PS Jakhar,30.825,72.525,046-3431115,dpo.tts@punjabpolice.gov.pk
+Toba Tek Singh,PS Pirmahal,30.7612,72.4312,046-3361315,dpo.tts@punjabpolice.gov.pk
+Toba Tek Singh,PS Arrouti,30.655,72.355,046-3381115,dpo.tts@punjabpolice.gov.pk
+Jhang,PS City Jhang,31.2781,72.3317,047-9200051,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS Kotwali Jhang,31.268,72.318,047-9200052,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS Saddar Jhang,31.255,72.345,047-9200053,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS Civil Lines,31.282,72.325,047-9200054,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS Satellite Town,31.291,72.338,047-9200055,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS Mochiwala,31.3524,72.5112,047-6510015,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS Massan,31.3912,72.1556,047-6550115,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS Shah Jewana,31.5214,72.3356,047-6520115,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS Lalian (Jhang),31.485,72.455,047-6530115,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS Qadirpur,31.155,72.185,047-6100115,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS 18-Hazari,31.1612,72.0812,047-7311115,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS City Shorkot,30.8256,72.0889,047-5310015,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS Saddar Shorkot,30.8189,72.075,047-5311315,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS Shorkot Cantt,30.7912,72.2356,047-5310115,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS Waryam Wala,30.9512,72.3112,047-5351115,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS Ahmad Pur Sial,30.685,71.765,047-5411115,dpo.jhg@punjabpolice.gov.pk
+Jhang,PS Garh Maharaja,30.835,71.905,047-5451115,dpo.jhg@punjabpolice.gov.pk
+Sahiwal,PS City Sahiwal,30.6682,73.1114,040-9200216,dpo.swl@punjabpolice.gov.pk
+Sahiwal,PS Fateh Sher,30.672,73.102,040-9200217,dpo.swl@punjabpolice.gov.pk
+Sahiwal,PS Ghalla Mandi,30.662,73.115,040-9200218,dpo.swl@punjabpolice.gov.pk
+Sahiwal,PS Civil Lines,30.665,73.108,040-9200219,dpo.swl@punjabpolice.gov.pk
+Sahiwal,PS Farid Town,30.685,73.095,040-9200230,dpo.swl@punjabpolice.gov.pk
+Sahiwal,PS Yousafwala,30.7356,73.1589,040-4504100,dpo.swl@punjabpolice.gov.pk
+Sahiwal,PS Saddar Sahiwal,30.612,73.125,040-9200220,dpo.swl@punjabpolice.gov.pk
+Sahiwal,PS Naiwala,30.585,72.9512,040-4402115,dpo.swl@punjabpolice.gov.pk
+Sahiwal,PS Noor Shah,30.785,73.0512,040-4411115,dpo.swl@punjabpolice.gov.pk
+Sahiwal,PS Kameer,30.4512,73.0112,040-4541115,dpo.swl@punjabpolice.gov.pk
+Sahiwal,PS City Chichawatni,30.5312,72.7014,040-2811315,dpo.swl@punjabpolice.gov.pk
+Sahiwal,PS Saddar Chichawatni,30.525,72.715,040-2811115,dpo.swl@punjabpolice.gov.pk
+Sahiwal,PS Kassowal,30.4589,72.8256,040-2761115,dpo.swl@punjabpolice.gov.pk
+Sahiwal,PS Shah Kot (Sahiwal),30.485,72.585,040-2841115,dpo.swl@punjabpolice.gov.pk
+Sahiwal,PS Dad Fatiana,30.565,72.5512,040-2831115,dpo.swl@punjabpolice.gov.pk
+Okara,PS City Okara,30.81,73.45,044-9200216,dpo.okr@punjabpolice.gov.pk
+Okara,PS Saddar Okara,30.8012,73.4612,044-9200217,dpo.okr@punjabpolice.gov.pk
+Okara,PS B-Division Okara,30.815,73.445,044-9200218,dpo.okr@punjabpolice.gov.pk
+Okara,PS A-Division Okara,30.808,73.455,044-9200219,dpo.okr@punjabpolice.gov.pk
+Okara,PS Civil Lines,30.812,73.458,044-9200220,dpo.okr@punjabpolice.gov.pk
+Okara,PS Satghara,30.9256,73.5124,044-2661015,dpo.okr@punjabpolice.gov.pk
+Okara,PS Gogera,31.0214,73.4989,044-2681015,dpo.okr@punjabpolice.gov.pk
+Okara,PS Shahore,30.7612,73.3512,044-2527115,dpo.okr@punjabpolice.gov.pk
+Okara,PS Renala Khurd,30.8856,73.5989,044-2621315,dpo.okr@punjabpolice.gov.pk
+Okara,PS Chorasta Mian Khan,30.7214,73.7112,044-4311015,dpo.okr@punjabpolice.gov.pk
+Okara,PS City Depalpur,30.672,73.6514,044-4541315,dpo.okr@punjabpolice.gov.pk
+Okara,PS Saddar Depalpur,30.665,73.665,044-4541115,dpo.okr@punjabpolice.gov.pk
+Okara,PS Hujra Shah Muqeem,30.7412,73.8212,044-4110315,dpo.okr@punjabpolice.gov.pk
+Okara,PS Basirpur,30.585,73.835,044-4140015,dpo.okr@punjabpolice.gov.pk
+Okara,PS Haveli Lakha,30.5124,73.7112,044-4131115,dpo.okr@punjabpolice.gov.pk
+Okara,PS Mandi Ahmadabad,30.6124,73.9512,044-4410115,dpo.okr@punjabpolice.gov.pk
+Pakpattan,PS City Pakpattan,30.3512,73.3856,045-7372115,dpo.ppn@punjabpolice.gov.pk
+Pakpattan,PS Saddar Pakpattan,30.342,73.395,045-7371115,dpo.ppn@punjabpolice.gov.pk
+Pakpattan,PS Farid Nagar,30.365,73.375,045-7351115,dpo.ppn@punjabpolice.gov.pk
+Pakpattan,PS Malika Hans,30.3812,73.2214,045-7631115,dpo.ppn@punjabpolice.gov.pk
+Pakpattan,PS Kalyana,30.4512,73.4512,045-7611115,dpo.ppn@punjabpolice.gov.pk
+Pakpattan,PS Chak Bedi,30.3556,73.585,045-7641115,dpo.ppn@punjabpolice.gov.pk
+Pakpattan,PS City Arifwala,30.2912,73.065,045-7833115,dpo.ppn@punjabpolice.gov.pk
+Pakpattan,PS Saddar Arifwala,30.282,73.0789,045-7831115,dpo.ppn@punjabpolice.gov.pk
+Pakpattan,PS Ahmad Yar,30.1512,73.1512,045-7881115,dpo.ppn@punjabpolice.gov.pk
+Pakpattan,PS Qaboola,30.1812,73.2512,045-7851115,dpo.ppn@punjabpolice.gov.pk

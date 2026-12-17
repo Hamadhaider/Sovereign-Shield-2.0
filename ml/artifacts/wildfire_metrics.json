@@ -1,0 +1,76 @@
+{
+  "task": "wildfire",
+  "trained": true,
+  "best_model": "random_forest",
+  "train_rows": 3014,
+  "test_rows": 754,
+  "features": [
+    "temp_max_c",
+    "humidity_pct",
+    "wind_speed_kmh",
+    "precip_7d_sum",
+    "elevation_m",
+    "district_code"
+  ],
+  "feature_importance": {
+    "temp_max_c": 0.3658,
+    "humidity_pct": 0.3751,
+    "wind_speed_kmh": 0.0389,
+    "precip_7d_sum": 0.1768,
+    "elevation_m": 0.0259,
+    "district_code": 0.0174
+  },
+  "models": {
+    "random_forest": {
+      "accuracy": 0.9483,
+      "precision": 0.9588,
+      "recall": 0.9288,
+      "f1_score": 0.9436,
+      "roc_auc": 0.9886,
+      "confusion_matrix": [
+        [
+          389,
+          14
+        ],
+        [
+          25,
+          326
+        ]
+      ]
+    },
+    "xgboost": {
+      "accuracy": 0.9456,
+      "precision": 0.9532,
+      "recall": 0.9288,
+      "f1_score": 0.9408,
+      "roc_auc": 0.9903,
+      "confusion_matrix": [
+        [
+          387,
+          16
+        ],
+        [
+          25,
+          326
+        ]
+      ]
+    }
+  },
+  "metrics": {
+    "accuracy": 0.9483,
+    "precision": 0.9588,
+    "recall": 0.9288,
+    "f1_score": 0.9436,
+    "roc_auc": 0.9886,
+    "confusion_matrix": [
+      [
+        389,
+        14
+      ],
+      [
+        25,
+        326
+      ]
+    ]
+  }
+}
